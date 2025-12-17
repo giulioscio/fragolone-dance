@@ -15,7 +15,7 @@
   const musicStart = document.getElementById('musicStart');
   const musicGame  = document.getElementById('musicGame');
 
-  const DURATION_MS = 60_000;
+  const DURATION_MS = 30_000;
   const FRAMES = 8;
   const FRAME_ANGLE = 360 / FRAMES; // 45°
   const TAP_BOOST = 850;
